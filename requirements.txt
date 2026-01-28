@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+numpy
+scipy
+python-dotenv
+websockets
+pydantic
+
+# Testing
+pytest
+httpx
